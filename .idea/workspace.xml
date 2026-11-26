@@ -5,20 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bdc5caee-39aa-4acc-b773-f066b78c35b4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/student-risk-predictor.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/dashboard.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/raw/dataset.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/notebook/01_eda.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/notebook/02_baseline_model.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/notebook/03_model_comparison.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/notebook/04_explainability.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
